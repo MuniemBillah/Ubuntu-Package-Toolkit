@@ -1,0 +1,8 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	dh_auto_install
+	install -D -m 0755 src/hello-world $(CURDIR)/debian/hello-world/usr/bin/hello-world

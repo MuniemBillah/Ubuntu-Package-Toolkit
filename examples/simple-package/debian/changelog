@@ -1,0 +1,7 @@
+hello-world (1.0.0-1) unstable; urgency=medium
+
+  * Initial release
+  * Added hello-world script
+  * Created Debian package
+
+ -- Example User <user@example.com>  Mon, 01 Jan 2024 12:00:00 +0000

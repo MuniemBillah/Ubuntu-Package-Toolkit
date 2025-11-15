@@ -1,0 +1,10 @@
+#!/bin/bash
+# Simple hello world script
+
+echo "Hello, World!"
+echo "This is a simple Debian package demonstration."
+echo ""
+echo "Package: hello-world"
+echo "Version: 1.0.0"
+echo ""
+echo "Built with Ubuntu Package Toolkit"

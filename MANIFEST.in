@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include TESTING_GUIDE.md
+include requirements.txt
+include requirements-dev.txt
+recursive-include src *.py
+recursive-include examples *
+recursive-include templates *
+recursive-include docs *.md
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]

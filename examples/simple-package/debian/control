@@ -1,0 +1,16 @@
+Source: hello-world
+Section: misc
+Priority: optional
+Maintainer: Example User <user@example.com>
+Build-Depends: debhelper (>= 10)
+Standards-Version: 4.5.0
+Homepage: https://example.com/hello-world
+
+Package: hello-world
+Architecture: all
+Depends: ${misc:Depends}
+Description: Simple hello world package
+ A simple example package that prints "Hello, World!".
+ .
+ This package is for demonstration purposes and shows
+ the basic structure of a Debian package.
